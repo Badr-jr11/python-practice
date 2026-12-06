@@ -1,0 +1,1 @@
+print(" Day 0 - Badr Starts the journey of learning Python")
